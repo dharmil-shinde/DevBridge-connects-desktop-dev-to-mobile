@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Localhost QR</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Localhost QR</h1>
+    <p class="subtitle">Scan to open on mobile (same WiFi)</p>
+
+    <div id="status" class="status"></div>
+    <div id="qr-container" class="qr-container"></div>
+    <div id="url-display" class="url-display"></div>
+    <div class="actions">
+      <button id="copy-btn" class="btn" disabled>Copy URL</button>
+    </div>
+    <div id="manual-ip" class="manual-ip" style="display: none;">
+      <label>IP not detected. Enter manually:</label>
+      <input type="text" id="ip-input" placeholder="192.168.1.100">
+      <button id="ip-submit" class="btn">Generate QR</button>
+    </div>
+  </div>
+
+  <script src="lib/qrcode.min.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>
